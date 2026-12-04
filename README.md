@@ -2,9 +2,9 @@
 
 Data scientist working on machine learning for music and time series.
 
-Before data science I worked as a jazz pianist, composer and music manager
-(B.Mus., UdK Berlin), including original music for Netflix's *The Queen's Gambit*
-(Emmy-nominated, 2021). That is why I build models musicians can actually steer.
+I am also a jazz pianist and composer (B.Mus., UdK Berlin); my work includes original
+music for Netflix's *The Queen's Gambit* (Emmy-nominated, 2021). That is why I build
+models musicians can actually steer.
 
 **Current focus:** interpretable generative models for symbolic music. I am building
 a melodic VAE whose latent space has named, steerable style axes, so a melody can be
