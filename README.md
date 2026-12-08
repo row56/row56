@@ -30,11 +30,5 @@ spatiotemporal forecasting.
   wells. The GRU matches a Temporal Fusion Transformer baseline. Trained as Kubernetes jobs.
   Presented at HydroML 2026 (UT Austin) and Groundwater Modeling and More 2026 (Princeton).
   It is a fork because I wrote the thesis within a research group, which owns the original.
-- **[routenplaner](https://github.com/row56/routenplaner)**: route optimization for
-  many addresses: Nominatim geocoding, real OSRM driving distances, TSP solved with
-  Google OR-Tools, web map frontend.
-- **[headlinecontext](https://github.com/row56/headlinecontext)**: detecting
-  misleading news headlines and generating corrective context. Graduate project for
-  INFO 259 at UC Berkeley.
 
 Reach me at kontakt@robert-wienroeder.de.
